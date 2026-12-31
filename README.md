@@ -31,8 +31,8 @@ Overall score: **3.2 / 10**
 Lowest-scoring checks:
 
 - **Code-Review** (1/10) — Found 3/30 approved changesets -- score normalized to 1
-- **Packaging** (-1/10) — packaging workflow not detected
 - **Maintained** (0/10) — 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
+- **Packaging** (-1/10) — packaging workflow not detected
 
 ## Source
 
@@ -56,12 +56,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-31 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-10-01 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-07-03 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2026-01-04 | 5 | 10 | 0 | 0 | 0 | 11 |
-| last720d | 2025-01-09 | 8 | 17 | 1 | 7 | 0 | 17 |
+| 30d | 2026-12-01 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-11-01 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-10-02 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-07-04 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2026-01-05 | 5 | 10 | 0 | 0 | 0 | 11 |
+| last720d | 2025-01-10 | 8 | 17 | 1 | 7 | 0 | 17 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for austin-tui lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:12:53Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:08:35Z._
